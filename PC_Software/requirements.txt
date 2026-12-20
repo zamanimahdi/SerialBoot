@@ -1,0 +1,3 @@
+# Packages needed to run the STM32 RS-485 Flasher:  pip install -r requirements.txt
+pyserial>=3.5        # serial port access
+cryptography>=37     # AES-CCM and AES-SIV

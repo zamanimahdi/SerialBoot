@@ -1,0 +1,35 @@
+# Secrets and generated key headers
+private/
+*.key
+aes_key.h
+link_key.h
+.env
+*.pem
+*.pfx
+# Builds, firmware and archives
+build*/
+cmake-build-*/
+dist/
+*.elf
+*.map
+*.bin
+*.hex
+*.efw
+*.a
+*.obj
+*.o
+*.exe
+*.zip
+*.rar
+*.log
+*.spec
+# Local tooling
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+*.bak
+*.user
+.DS_Store

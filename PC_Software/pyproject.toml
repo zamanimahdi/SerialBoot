@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rs485-flasher"
+description = "PC software of the STM32 RS-485 bootloader (AES-CCM encrypted firmware update)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["pyserial>=3.5", "cryptography>=37"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+# Needed for the tests: pytest for all of them, unicorn and pyelftools for the
+# tests that run the firmware in an emulator (folder ../tests)
+test = ["pytest>=7", "unicorn>=2.0", "pyelftools>=0.29"]
+
+[project.scripts]
+rs485-flasher = "rs485_flasher.cli:main"
+
+[project.gui-scripts]
+rs485-flasher-gui = "rs485_flasher.gui:main"
+
+[tool.setuptools]
+packages = ["rs485_flasher"]
+
+[tool.setuptools.dynamic]
+version = { attr = "rs485_flasher.__version__" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
