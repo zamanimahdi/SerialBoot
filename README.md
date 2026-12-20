@@ -2,6 +2,10 @@
 
 # SerialBoot 3.0
 
+[Download the Windows x64 flasher](https://github.com/zamanimahdi/SerialBoot/releases/download/v3.0.0/SerialBoot.exe) · [Release notes and SHA-256](https://github.com/zamanimahdi/SerialBoot/releases/tag/v3.0.0)
+
+The standalone Windows app runs without Python. Select your own link key and, for raw images, the image key. The executable is unsigned.
+
 SerialBoot updates Cortex-M firmware over UART or half-duplex RS-485. The repository includes a resident C bootloader, a small application listener, a Python CLI and desktop flasher, and a buildable STM32G030F6 example.
 
 The reference board uses **USART1, 57600 baud, 8E1**. The STM32G030 application starts at **0x08004000** and has **16 KiB** available. The resident loader must be installed once using a hardware programmer. Subsequent application updates travel over serial.
