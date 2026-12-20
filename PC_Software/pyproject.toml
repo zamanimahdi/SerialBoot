@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "rs485-flasher"
 description = "PC software of the STM32 RS-485 bootloader (AES-CCM encrypted firmware update)"
 readme = "README.md"
+license = {text = "MIT"}
 requires-python = ">=3.9"
 dependencies = ["pyserial>=3.5", "cryptography>=37"]
 dynamic = ["version"]

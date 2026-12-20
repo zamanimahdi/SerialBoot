@@ -222,4 +222,6 @@ The tests compile the demo from source. They exercise ARM instructions in Unicor
 | Image will not run | Vector base, RAM limits, successful END and installed CRC |
 | No update after reinstall | Journal preservation, writable pages and matching firmware versions |
 
-See [third-party notices](NOTICE.md) for bundled components.
+## License
+
+The original SerialBoot firmware, Python flasher, examples and tests are available under the [MIT License](LICENSE). Bundled third-party components retain their [respective licenses](NOTICE.md).
